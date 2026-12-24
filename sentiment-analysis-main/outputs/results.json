@@ -1,0 +1,69 @@
+{
+  "final_config": {
+    "max_len": 200,
+    "max_vocab": 30000,
+    "min_freq": 2,
+    "embedding_dim": 300,
+    "hidden_dim": 128,
+    "num_layers": 1,
+    "bidirectional": true,
+    "kernel_sizes": [
+      3,
+      5,
+      7
+    ],
+    "embed_dropout": 0.3,
+    "dropout": 0.5,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "batch_size": 64,
+    "epochs": 15,
+    "grad_clip": 1.0,
+    "sched_factor": 0.5,
+    "sched_patience": 1,
+    "min_lr": 1e-05,
+    "patience": 4,
+    "seed": 42
+  },
+  "test_metrics": {
+    "accuracy": 0.9255,
+    "precision": 0.9207519734108849,
+    "recall": 0.924207673060884,
+    "f1": 0.9224765868886576,
+    "tp": 8865,
+    "tn": 9645,
+    "fp": 763,
+    "fn": 727,
+    "loss": 0.19481081585884094
+  },
+  "validation_metrics": {
+    "accuracy": 0.92675,
+    "precision": 0.919613176186159,
+    "recall": 0.9319109840751327,
+    "f1": 0.9257212391623992,
+    "tp": 9129,
+    "tn": 9406,
+    "fp": 798,
+    "fn": 667,
+    "loss": 0.193219859790802
+  },
+  "baseline_validation_metrics": {
+    "accuracy": 0.92675,
+    "precision": 0.919613176186159,
+    "recall": 0.9319109840751327,
+    "f1": 0.9257212391623992,
+    "tp": 9129,
+    "tn": 9406,
+    "fp": 798,
+    "fn": 667,
+    "loss": 0.193219859790802
+  },
+  "hyperparameter_search": [],
+  "training_health_ok": true,
+  "resources": {
+    "peak_ram_mb": 2145.25,
+    "peak_gpu_mb": 791.50927734375,
+    "startup_seconds": 15.342265605926514,
+    "total_seconds": 106.38344216346741
+  }
+}
